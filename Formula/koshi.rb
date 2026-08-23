@@ -4,16 +4,16 @@ class Koshi < Formula
   license "MIT"
 
   on_arm do
-    url "https://github.com/gohyuhan/koshi/releases/download/v0.2.0/koshi-v0.2.0-darwin-arm64.tar.gz"
-    sha256 "d07477612b9d31db31f4b8663e9a0c08dbfa0e9a2d608f5d12e26326a40b03d3"
+    url "https://github.com/gohyuhan/koshi/releases/download/v0.3.0/koshi-v0.3.0-darwin-arm64.tar.gz"
+    sha256 "ba293d755464e7148bbf699c972b262dac8b54c676009b21e6b9ab9e1e5860c8"
   end
 
   on_intel do
-    url "https://github.com/gohyuhan/koshi/releases/download/v0.2.0/koshi-v0.2.0-darwin-amd64.tar.gz"
-    sha256 "c3944c7ca0eabf930404d116a4ca497daeeea95faf8bde49fa99603239096d92"
+    url "https://github.com/gohyuhan/koshi/releases/download/v0.3.0/koshi-v0.3.0-darwin-amd64.tar.gz"
+    sha256 "662db4980ef41ba0b1694cf205f0dc7d74677a3ea09a2d4ff7e6e3ac34900936"
   end
 
-  version "0.2.0"
+  version "0.3.0"
 
   def install
     bin.install "koshi"
